@@ -1,0 +1,26 @@
+{
+  "name": "react",
+  "version": "1.0.0",
+  "description": "React Learning",
+  "homepage": "https://github.com/Suryamaheshd/React-Learning#readme",
+  "bugs": {
+    "url": "https://github.com/Suryamaheshd/React-Learning/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Suryamaheshd/React-Learning.git"
+  },
+  "license": "ISC",
+  "author": "Surya Mahesh",
+  "type": "commonjs",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  }
+}
